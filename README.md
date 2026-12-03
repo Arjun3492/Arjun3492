@@ -4,7 +4,7 @@
 **Full Stack & AI Engineer | Building Scalable SaaS, Cloud Systems & AI-Powered Applications**
 
 🚀 Building end-to-end products, from intuitive interfaces to distributed backend systems.<br>
-🤖 Exploring LLMs, AI Agents, RAG & Conversational AI.<br>
+🤖 Exploring LLMs, AI Agents, RAG & Generative AI.<br>
 ⚡ Passionate about system design, automation & solving real-world problems.
 
 ### 🛠️ Tech Stack
